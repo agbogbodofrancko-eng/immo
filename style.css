@@ -1,0 +1,392 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: rgb(36, 16, 16); 
+  position: fixed;
+  top: 0;
+  width: 1243px;
+  top: -100px;
+  animation: slideDown 1s forwards;
+}
+@keyframes slideDown {
+  to { top: 0; }
+}
+@keyframes identifier {
+  
+}
+
+.logo a {
+  font-size: 50px;
+  text-decoration: none;
+  color: #075fb1;
+  display: inline-block;
+  animation: upDown 2s ease-in-out infinite;
+}
+
+@keyframes upDown {
+  0%   { transform: translateY(0); }
+  25%  { transform: translateY(7px); }
+  75%  { transform: translateY(-7px); }
+  100% { transform: translateY(0); }
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+}
+
+.boutton {
+  background-color: #075fb1;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.part_1 {
+  margin-top: 85px;
+  background-image: url(image/PREMIERE\ P1.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 600px;
+
+  p {
+    font-size: 18px;
+    margin: -20px 20px;
+    font-weight: bolder;
+    color: white;
+  }
+
+  button {
+    margin: 50px 120px;
+    padding: 15px 30px;
+    background-color: #075fb1;
+    a {
+      text-decoration: none;
+      color: white;
+    }
+  }
+}
+
+.part_1 h1 {
+  font-size: 70px;
+  padding: 250px 10px 0 10px;
+  color: rgb(255, 255, 255);
+}
+
+.Homes {
+  display: grid;
+  grid-template-columns: repeat(3, 350px);
+  gap: 30px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.Homes div {
+  padding: 10px;
+  background-color: rgba(252, 208, 151, 0.295);
+  text-align: center;
+  border-radius: 30px;
+}
+
+.Homes div button {
+  background-color: rgb(192, 192, 207);
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-weight: 400;
+  border: none;
+
+  a {
+    text-decoration: none;
+    color: #075fb1;
+  }
+}
+
+.Homes div button:hover {
+  background-color: white;
+  color: #075fb1;
+  transition: background-color 0.5s;
+
+  a {
+    text-decoration: none;
+    color: #075fb1;
+  }
+}
+
+.Homes div img {
+  
+  width: 300px;
+  height: 250px;
+  border-radius: 30px;
+}
+
+.button_2 {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+
+  button {
+    padding: 10px 30px;
+    color: #075fb1;
+    background-color: white;
+  }
+
+  button:hover{
+    background-color: #075fb1;
+    color: white;
+    transition: 0.5s;
+    
+    
+  }
+
+  a {
+    text-decoration: none;
+    color: #075fb1;
+    }
+    a:hover {
+      color: white;
+    }
+}
+
+.us {
+  margin-top: 50px;
+  background-color: rgba(209, 255, 255, 0.527);
+  height: 360px;
+  padding-top: 15px;
+}
+
+.us_content {
+  display: grid;
+  grid-template-columns: 300px 300px 300px;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+}
+
+.us_content img {
+  border-radius: 10px;
+}
+
+.footer_1 {
+  background-image: url("image/bas.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.footer_1 h2 {
+  color: white;
+}
+
+.footer_1 button {
+  padding: 20px 35px;
+  background-color: #075fb1;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.nous {
+  text-align: center;
+  margin-top: 40px;
+  padding: 120px;
+  background-image: url("image/Nous.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  width: 1143px;
+}
+
+.tarifs_1 {
+  display: grid;
+  grid-template-columns: 600px 600px;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 88px;
+  align-items: center;
+  background-color: #9c8f7c;
+  padding: 20px;
+}
+
+.tarifs_1 img {
+  background-image: url("image/1.jpg");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 535px;
+}
+
+.contact {
+  margin-top: 75px;
+  background-image: url(image/contact\ img.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 850px;
+  text-align: center;
+}
+
+.prestations {
+  margin-top: 100px;
+}
+
+.lou {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.service {
+  margin-top: 87px;
+  background-image: url(image/aaa.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height:1600px;
+  text-align: center;
+
+}
+
+.serv {
+  display: grid;
+  grid-template-columns: 330px 330px 330px;
+  justify-content: center;
+  gap: 25px;
+  align-items: center;
+  padding: 10px;
+
+  div img {
+    width: 280px;
+    height: 180px;
+  }
+}
+
+.serv div {
+  background-color: #075fb180;
+  padding: 20px;
+
+  p {
+    text-align: left;
+    color: white;
+  }
+}
+
+.lou_did {
+  button {
+    padding: 10px 20px;
+    background-color: #075fb1;
+  }
+}
+
+.contact-info p {
+  color: white;
+}
+
+.contact-info img {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 6px;
+}
+
+.login {
+  margin-top: 88px;
+  text-align: center;
+  padding: 0 300px 0 300px;
+}
+
+.login-form {
+  text-align: center;
+
+  button {
+    padding: 10px 30px;
+    background-color: #19558d;
+    color: white;
+  }
+}
+
+.hero {
+  background-image: url(image/IMG-20260707-WA0077.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 850px;
+  text-align: center;
+  color: white;
+  padding: 80px 5% 60px;
+}
+    
+.hero h1 {
+  font-size: 50px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-box {
+  background: rgba(255,255,255,0.95);
+  color: #333;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.form-container {
+  flex: 1;
+  min-width: 300px;
+  background: rgba(255,255,255,0.95);
+  color: #333;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.form-container h2 {
+  color: #00cc99;
+  margin-bottom: 20px;
+}
+
+input, textarea, select {
+width: 100%;
+padding: 12px;
+margin-bottom: 18px;
+border: 1px solid #ddd;
+border-radius: 5px;
+font-size: 16px;
+}
+
+.btn-send {
+  background: #6f42c1;
+  color: white;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+.hero {
+  background-image: url(image/contact\ img.jpg);
+}
